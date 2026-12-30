@@ -1,0 +1,77 @@
+[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  box-sizing: border-box;
+  min-height: 100dvh;
+  display: grid;
+  grid-template-rows: 1fr auto 1fr;
+  justify-items: center;
+  gap: clamp(1rem, 4dvh, 2rem);
+  padding: 1rem;
+  text-align: center;
+}
+
+h1 {
+  align-self: end;
+  margin: 0;
+}
+
+h1 img {
+  display: block;
+  width: min(72vw, 75dvh, 22rem);
+  height: auto;
+}
+
+.install {
+  position: relative;
+  display: flex;
+  border: 1px solid var(--rule);
+  border-radius: 0.75rem;
+}
+
+.install code {
+  padding: 1rem;
+  font: clamp(0.875rem, 1.6vw, 1rem) / 1.5 monospace;
+  text-align: left;
+  line-break: anywhere;
+  text-wrap: balance;
+  user-select: all;
+}
+
+.install button {
+  display: grid;
+  place-items: center;
+  flex: 0 0 3.25rem;
+  border: 0;
+  border-radius: 0 0.7rem 0.7rem 0;
+  background: var(--surface);
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.install button:hover {
+  color: var(--ink);
+}
+
+.install button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.install [role="status"] {
+  position: absolute;
+  inset: calc(100% + 0.5rem) 0 auto;
+  color: var(--muted);
+}
+
+@media (scripting: none) {
+  .install button {
+    display: none;
+  }
+}

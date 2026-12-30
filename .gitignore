@@ -1,0 +1,14 @@
+/node_modules/
+/.next/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+
+.env*
+!.env.example
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Распакованные материалы лежат в docs/ai/Mycelio-68/.
+/docs/ai/Mycelio-68-web-design.zip
